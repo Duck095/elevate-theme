@@ -8,8 +8,9 @@
 		{
 			"step": "installTheme",
 			"themeData": {
-				"resource": "git",
-				"url": "https://github.com/Duck095/elevate-theme"
+				"resource": "git:directory",
+				"url": "https://github.com/Duck095/elevate-theme",
+				"ref": "main"
 			},
 			"options": {
 				"activate": true
