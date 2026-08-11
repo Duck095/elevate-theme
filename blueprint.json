@@ -1,0 +1,29 @@
+{
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "installTheme",
+			"themeZipFile": {
+				"resource": "url",
+				"url": "file:///elevate-theme/"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Elevate Personal Training",
+				"blogdescription": "Personal Trainer in Sydney | Build Strength. Move Better. Feel Confident.",
+				"show_on_front": "page",
+				"permalink_structure": "/%postname%/",
+				"timezone_string": "Australia/Sydney"
+			}
+		}
+	]
+}

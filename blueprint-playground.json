@@ -1,0 +1,32 @@
+{
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"steps": [
+		{
+			"step": "installTheme",
+			"themeZipFile": {
+				"resource": "url",
+				"url": "https://github-proxy.playground.wordpress.net/proxy.php?org=duyTvT0205&repo=elevate-theme&branch=main"
+			},
+			"options": {
+				"activate": true
+			}
+		},
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Elevate Personal Training",
+				"blogdescription": "Personal Trainer in Sydney | Build Strength. Move Better. Feel Confident.",
+				"show_on_front": "page",
+				"permalink_structure": "/%postname%/"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require_once '/wordpress/wp-load.php'; do_action('after_switch_theme'); ?>"
+		}
+	]
+}
