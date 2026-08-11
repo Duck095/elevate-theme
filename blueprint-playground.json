@@ -7,9 +7,9 @@
 	"steps": [
 		{
 			"step": "installTheme",
-			"themeZipFile": {
-				"resource": "url",
-				"url": "https://github.com/Duck095/elevate-theme/archive/refs/heads/main.zip"
+			"themeData": {
+				"resource": "git",
+				"url": "https://github.com/Duck095/elevate-theme"
 			},
 			"options": {
 				"activate": true
