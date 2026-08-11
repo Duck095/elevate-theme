@@ -9,7 +9,7 @@
 			"step": "installTheme",
 			"themeZipFile": {
 				"resource": "url",
-				"url": "https://github-proxy.playground.wordpress.net/proxy.php?org=duyTvT0205&repo=elevate-theme&branch=main"
+				"url": "https://github-proxy.playground.wordpress.net/proxy.php?org=Duck095&repo=elevate-theme&branch=main"
 			},
 			"options": {
 				"activate": true

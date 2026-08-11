@@ -6,7 +6,7 @@ A modern, premium WordPress theme for a personal training lead-generation websit
 
 ## 🖥 Live Demo
 
-**[▶ Open in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/duyTvT0205/elevate-theme/main/blueprint-playground.json)**
+**[▶ Open in WordPress Playground](https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Duck095/elevate-theme/main/blueprint-playground.json)**
 
 Click the link above to launch a fully working WordPress site in your browser — no installation needed.
 
